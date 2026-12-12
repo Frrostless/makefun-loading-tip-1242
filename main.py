@@ -2,7 +2,7 @@ import os
 
 # Loading screen tip entry: writes one tip line to entry.txt.
 
-ENTRY = "Tip: pay rent on the 1st, not the 5th; your landlord's memory loads faster than your paycheck."
+ENTRY = 'Tip: call your mother back before she upgrades from "just checking in" to a wellness check with your landlord.'
 
 assert 1 <= len(ENTRY) <= 160, len(ENTRY)
 assert len(ENTRY.split()) <= 25, len(ENTRY.split())
