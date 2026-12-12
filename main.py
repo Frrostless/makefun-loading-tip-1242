@@ -2,7 +2,7 @@ import os
 
 # Loading screen tip entry: writes one tip line to entry.txt.
 
-ENTRY = 'Tip: call your mother back before she upgrades from "just checking in" to a wellness check with your landlord.'
+ENTRY = 'Tip: your inbox refilled overnight because "per my last email" is a spell that summons two more emails.'
 
 assert 1 <= len(ENTRY) <= 160, len(ENTRY)
 assert len(ENTRY.split()) <= 25, len(ENTRY.split())
